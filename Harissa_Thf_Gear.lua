@@ -144,19 +144,19 @@ function init_gear_sets()
     -- Weaponskill sets
 
     -- Default set for any weaponskill that isn't any more specifically defined
-    sets.precast.WS = {ammo="Aurgelmir Orb +1",
-        head="Volte Tiara",
-        body="Malignance Tabard",
-        hands="Malignance Gloves",
+    sets.precast.WS = {ammo="Yetshila +1",
+        head="Blistering Sallet +1",
+        body="Meg. Cuirie +2",
+        hands="Mummu Wrists +2",
         legs="Mummu Kecks +2",
         feet="Mummu Gamash. +2",
         neck="Fotia Gorget",
         waist="Fotia Belt",
-        left_ear={ name="Moonshade Earring", augments={'"Mag.Atk.Bns."+4','TP Bonus +250',}},
-        right_ear="Sherida Earring",
-        left_ring="Apate Ring",
+        left_ear="Odr Earring",
+        right_ear="Moonshade Earring",
+        left_ring="Petrov Ring",
         right_ring="Karieyh Ring +1",
-        back="Kayapa Cape",}
+        back="Alabaster Mantle",}
 		
     sets.precast.WS.SomeAcc = set_combine(sets.precast.WS, {neck="Erudit. Necklace"})
     sets.precast.WS.Acc = set_combine(sets.precast.WS, {neck="Erudit. Necklace",ear1="Telos Earring",ear2="Cessance Earring",body="Meg. Cuirie +2",legs="Meg. Chausses +2",feet="Meg. Jam. +2"})
@@ -164,7 +164,8 @@ function init_gear_sets()
 
     -- Specific weaponskill sets.  Uses the base set if an appropriate WSMod version isn't found.
     sets.precast.WS["Exenterator"] = set_combine(sets.precast.WS, {back="Ik Cape"})
-    sets.precast.WS["Rudra's Storm"] = set_combine(sets.precast.WS, {neck="Caro Necklace",ear1="",ear2="Ishvara Earring",body="",back=""})
+    sets.precast.WS["Rudra's Storm"] = set_combine(sets.precast.WS, {ammo="Voluspa Tathlum",head=gear.herculean_ws_head,neck="Caro Necklace",
+        ear1="Sherida Earring",hands="Meg. Gloves +2",ring1="Epaminondas's Ring",waist="Sinew Belt",legs="SV Loincloth +1",feet="Olorun Boots"})
     sets.precast.WS["Rudra's Storm"].SomeAcc = set_combine(sets.precast.WS.SomeAcc, {neck="Caro Necklace",back=gear.wsd_jse_back})
     sets.precast.WS["Rudra's Storm"].Acc = set_combine(sets.precast.WS.Acc, {ear1="Moonshade Earring",body="Meg. Cuirie +2",back=gear.wsd_jse_back})
 	sets.precast.WS["Rudra's Storm"].FullAcc = set_combine(sets.precast.WS.FullAcc, {back=gear.wsd_jse_back})
@@ -173,7 +174,7 @@ function init_gear_sets()
     sets.precast.WS["Rudra's Storm"].TA = set_combine(sets.precast.WS["Rudra's Storm"].Fodder, {ammo="Yetshila +1",body="Meg. Cuirie +2",legs="Pill. Culottes +3"})
     sets.precast.WS["Rudra's Storm"].SATA = set_combine(sets.precast.WS["Rudra's Storm"].Fodder, {ammo="Yetshila +1",body="Meg. Cuirie +2",legs="Pill. Culottes +3"})
 
-    sets.precast.WS["Mandalic Stab"] = set_combine(sets.precast.WS, {neck="Caro Necklace",ear2="Ishvara Earring",back=gear.wsd_jse_back})
+    sets.precast.WS["Mandalic Stab"] = set_combine(sets.precast.WS["Rudra's Storm"], {})
     sets.precast.WS["Mandalic Stab"].SomeAcc = set_combine(sets.precast.WS.SomeAcc, {neck="Caro Necklace",ear1="Moonshade Earring",body="Meg. Cuirie +2",back=gear.wsd_jse_back})
     sets.precast.WS["Mandalic Stab"].Acc = set_combine(sets.precast.WS.Acc, {ear1="Moonshade Earring",body="Meg. Cuirie +2",back=gear.wsd_jse_back})
 	sets.precast.WS["Mandalic Stab"].FullAcc = set_combine(sets.precast.WS.FullAcc, {back=gear.wsd_jse_back})
@@ -191,7 +192,7 @@ function init_gear_sets()
     sets.precast.WS["Shark Bite"].TA = set_combine(sets.precast.WS["Shark Bite"].Fodder, {ammo="Yetshila +1",body="Meg. Cuirie +2",legs="Pill. Culottes +3"})
     sets.precast.WS["Shark Bite"].SATA = set_combine(sets.precast.WS["Shark Bite"].Fodder, {ammo="Yetshila +1",body="Meg. Cuirie +2",legs="Pill. Culottes +3"})
 	
-    sets.precast.WS['Evisceration'] = set_combine(sets.precast.WS, {ammo="Yetshila +1",legs="Samnuha Tights",})
+    sets.precast.WS['Evisceration'] = set_combine(sets.precast.WS, {})
     sets.precast.WS['Evisceration'].SomeAcc = set_combine(sets.precast.WS.SomeAcc, {ammo="Yetshila +1",head="Adhemar Bonnet +1",ear1="Moonshade Earring",ear2="Odr Earring",neck="Fotia Gorget",body="Abnoba Kaftan",hands="Mummu Wrists +2",ring1="Begrudging Ring",waist="Fotia Belt",legs="Mummu Kecks +2",feet="Mummu Gamash. +2"})
     sets.precast.WS['Evisceration'].Acc = set_combine(sets.precast.WS.Acc, {ammo="Yetshila +1",head="Mummu Bonnet +2",ring1="Begrudging Ring",neck="Fotia Gorget",body="Sayadio's Kaftan",hands="Mummu Wrists +2",waist="Fotia Belt",legs="Mummu Kecks +2",feet="Mummu Gamash. +2"})
 	sets.precast.WS['Evisceration'].FullAcc = set_combine(sets.precast.WS.FullAcc, {ammo="Yetshila +1",head="Mummu Bonnet +2",body="Mummu Jacket +2",hands="Mummu Wrists +2",legs="Mummu Kecks +2",feet="Mummu Gamash. +2"})
@@ -229,8 +230,8 @@ function init_gear_sets()
         feet="Herculean Boots",
         neck="Sanctity Necklace",
         waist="Orpheus's Sash",
-        left_ear="Odr Earring",
-        right_ear="Sherida Earring",
+        left_ear="Sherida Earring",
+        right_ear="Odr Earring",
         left_ring="Metamor. Ring +1",
         right_ring="Shiva Ring +1",
         back="Toro Cape",}
@@ -238,8 +239,8 @@ function init_gear_sets()
     sets.precast.WS['Aeolian Edge'].TH = set_combine(sets.precast.WS['Aeolian Edge'], sets.TreasureHunter)
 
 	-- Swap to these on Moonshade using WS if at 3000 TP
-	sets.MaxTP = {ear1="Ishvara Earring",ear2="Sherida Earring"}
-	sets.AccMaxTP = {ear1="Mache Earring +1",ear2="Sherida Earring"}
+	sets.MaxTP = {ear2="Ishvara Earring",ear1="Sherida Earring"}
+	sets.AccMaxTP = {ear2="Mache Earring +1",ear1="Sherida Earring"}
 
     --------------------------------------
     -- Midcast sets
@@ -281,9 +282,9 @@ function init_gear_sets()
     -- Idle sets (default idle set not needed since the other three are defined, but leaving for testing purposes)
 
     sets.idle = {ammo="Staunch Tathlum +1",
-        head="Nyame Helm",body="Nyame Mail",hands="Nyame Gauntlets",legs="Nyame Flanchard",
-		feet="Jute Boots +1",neck="Loricate Torque +1",waist="Flume Belt +1",ear1="Cessance Earring",
-		ear2="Alabaster Earring",ring1="Defending Ring",ring2="Karieyh Ring +1",back="Archon Cape"}
+        head="Nyame Helm",body="Malignance Tabard",hands="SV Gauntlets +1",legs="Nyame Flanchard",
+		feet="Jute Boots +1",neck="Loricate Torque +1",waist="Null Belt",ear1="Etiolation Earring",
+		ear2="Alabaster Earring",ring1="Defending Ring",ring2="Karieyh Ring +1",back="Moonlight Cape"}
 		
     sets.idle.Sphere = set_combine(sets.idle, {body="Mekosu. Harness"})
 
@@ -316,19 +317,19 @@ function init_gear_sets()
     --------------------------------------
 
     -- Normal melee group
-    sets.engaged = {ammo="Aurgelmir Orb +1",
-                    head="Nyame Helm",
-                    body="Nyame Mail",
-                    hands="Nyame Gauntlets",
-                    legs="Nyame Flanchard",
-                    feet="Nyame Sollerets",
-                    neck="Asperity Necklace",
-                    waist="Sarissapho. Belt",
+    sets.engaged = {ammo="Coiste Bodhar",
+                    head="Volte Tiara",
+                    body="Volte Harness",
+                    hands="Malignance Gloves",
+                    legs="Volte Tights",
+                    feet="Rawhide Boots",
+                    neck="Anu Torque",
+                    waist="Reiki Yotai",
                     left_ear="Sherida Earring",
                     right_ear="Skulk. Earring +1",
-                    left_ring="Epona's Ring",
-                    right_ring="Petrov Ring",
-                    back="Bleating Mantle",}
+                    left_ring="Petrov Ring",
+                    right_ring="Epona's Ring",
+                    back="Null Shawl",}
 		
     sets.engaged.SomeAcc = {ammo="Aurgelmir Orb +1",
         head="Dampening Tam",neck="Erudit. Necklace",ear1="Brutal Earring",ear2="Mache Earring +1",
