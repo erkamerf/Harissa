@@ -285,7 +285,8 @@ function init_gear_sets()
 	sets.midcast['Blue Magic'].MagicalVit = set_combine(sets.midcast['Blue Magic'].Magical, {})
 	sets.midcast['Blue Magic'].MagicalDex = set_combine(sets.midcast['Blue Magic'].Magical, {})
 
-	sets.midcast['Blue Magic'].MagicAccuracy = set_combine(sets.midcast['Blue Magic'].Magical, {head="Hashishin Kavuk +3",hands="Hashi. Bazu. +3",legs="Hashishin Tayt +3",neck={ name="Mirage Stole +1", augments={'Path: A',}},right_ear={ name="Hashi. Earring +1", augments={'System: 1 ID: 1676 Val: 0','Accuracy+14','Mag. Acc.+14','"Dbl.Atk."+5',}},right_ring="Stikini Ring +1",back="Aurist's Cape +1",})
+	sets.midcast['Blue Magic'].MagicAccuracy = set_combine(sets.midcast['Blue Magic'].Magical, {head="Hashishin Kavuk +3",hands="Hashi. Bazu. +3",legs="Hashishin Tayt +3",
+		neck={ name="Mirage Stole +1", augments={'Path: A',}},right_ear="Hashi. Earring +1",right_ring="Stikini Ring +1",back="Aurist's Cape +1",})
 
 	sets.midcast['Blue Magic'].Magical.Resistant = set_combine(sets.midcast['Blue Magic'].MagicAccuracy,{waist="Yamabuki-no-Obi",})
 
@@ -477,7 +478,7 @@ function init_gear_sets()
     				neck="Combatant's Torque",
     				waist="Sarissapho. Belt",
     				left_ear="Cessance Earring",
-    				right_ear="Telos Earring",
+    				right_ear="Hashi. Earring +1",
     				left_ring="Chirich Ring +1",
     				right_ring="Chirich Ring +1",
     				back="Null Shawl",}
