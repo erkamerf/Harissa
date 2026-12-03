@@ -179,58 +179,58 @@ function init_gear_sets()
 	sets.midcast['Full Cure'] = sets.midcast.FastRecast
 	
 	sets.midcast.Cure = {main="Daybreak",sub="Sors Shield",ammo="Pemphredo Tathlum",
-		head="Gende. Caubeen +1",neck="Nodens Gorget",ear1="Glorious Earring",ear2="Ebers Earring +1",
+		head="Theo. Cap +1",neck="Nodens Gorget",ear1="Glorious Earring",ear2="Ebers Earring +1",
 		body="Theo. Bliaut +1",hands="Theo. Mitts +1",ring1="Janniston Ring",ring2="Menelaus's Ring",
 		back=gear.cape_midcast_cure,waist="Luminary Sash",legs="Ebers Pant. +2",feet="Kaykaus Boots"}
 		
 	sets.midcast.CureSolace = {main="Daybreak",sub="Sors Shield",ammo="Pemphredo Tathlum",
-		head="Gende. Caubeen +1",neck="Incanter's Torque",ear1="Glorious Earring",ear2="Ebers Earring +1",
+		head="Theo. Cap +1",neck="Incanter's Torque",ear1="Glorious Earring",ear2="Ebers Earring +1",
 		body="Ebers Bliaut +2",hands="Theo. Mitts +1",ring1="Janniston Ring",ring2="Menelaus's Ring",
 		back=gear.cape_midcast_cure,waist="Luminary Sash",legs="Ebers Pant. +2",feet="Kaykaus Boots"}
 
 	sets.midcast.LightWeatherCure = {main="Chatoyant Staff",sub="Curatio Grip",ammo="Esper Stone +1",
-		head="Gende. Caubeen +1",neck="Incanter's Torque",ear1="Glorious Earring",ear2="Ebers Earring +1",
+		head="Theo. Cap +1",neck="Incanter's Torque",ear1="Glorious Earring",ear2="Ebers Earring +1",
 		body="Kaykaus Bliaut",hands="Theo. Mitts +1",ring1="Janniston Ring",ring2="Lebeche Ring",
 		back="Twilight Cape",waist="Hachirin-no-Obi",legs="Ebers Pant. +2",feet="Kaykaus Boots"}
 
 	sets.midcast.LightWeatherCureSolace = {main="Chatoyant Staff",sub="Curatio Grip",ammo="Esper Stone +1",
-		head="Gende. Caubeen +1",neck="Incanter's Torque",ear1="Mendi. Earring",ear2="Glorious Earring",
+		head="Theo. Cap +1",neck="Incanter's Torque",ear1="Mendi. Earring",ear2="Glorious Earring",
 		body="Ebers Bliaut +2",hands="Theo. Mitts +1",ring1="Janniston Ring",ring2="Lebeche Ring",
 		back=gear.cape_midcast_cure,waist="Hachirin-no-Obi",legs="Ebers Pant. +2",feet="Kaykaus Boots"}
 		
 	sets.midcast.LightDayCureSolace = {main="Daybreak",sub="Sors Shield",ammo="Pemphredo Tathlum",
-		head="Gende. Caubeen +1",neck="Incanter's Torque",ear1="Mendi. Earring",ear2="Glorious Earring",
+		head="Theo. Cap +1",neck="Incanter's Torque",ear1="Mendi. Earring",ear2="Glorious Earring",
 		body="Ebers Bliaut +2",hands="Theo. Mitts +1",ring1="Janniston Ring",ring2="Menelaus's Ring",
 		back=gear.cape_midcast_cure,waist="Hachirin-no-Obi",legs="Ebers Pant. +2",feet="Kaykaus Boots"}
 
 	sets.midcast.LightDayCure = {main="Daybreak",sub="Sors Shield",ammo="Pemphredo Tathlum",
-		head="Gende. Caubeen +1",neck="Incanter's Torque",ear1="Mendi. Earring",ear2="Glorious Earring",
+		head="Theo. Cap +1",neck="Incanter's Torque",ear1="Mendi. Earring",ear2="Glorious Earring",
 		body="Theo. Bliaut +1",hands="Theo. Mitts +1",ring1="Janniston Ring",ring2="Menelaus's Ring",
 		back="Twilight Cape",waist="Hachirin-no-Obi",legs="Ebers Pant. +2",feet="Kaykaus Boots"}
 
 	sets.midcast.Curaga = {main="Daybreak",sub="Sors Shield",ammo="Pemphredo Tathlum",
-		head="Gende. Caubeen +1",neck="Incanter's Torque",ear1="Mendi. Earring",ear2="Glorious Earring",
+		head="Theo. Cap +1",neck="Incanter's Torque",ear1="Mendi. Earring",ear2="Glorious Earring",
 		body="Theo. Bliaut +1",hands="Theo. Mitts +1",ring1="Janniston Ring",ring2="Menelaus's Ring",
 		back=gear.cape_midcast_cure,waist="Luminary Sash",legs="Ebers Pant. +2",feet="Kaykaus Boots"}
 		
 	sets.midcast.LightWeatherCuraga = {main="Chatoyant Staff",sub="Curatio Grip",ammo="Esper Stone +1",
-		head="Gende. Caubeen +1",neck="Incanter's Torque",ear1="Mendi. Earring",ear2="Glorious Earring",
+		head="Theo. Cap +1",neck="Incanter's Torque",ear1="Mendi. Earring",ear2="Glorious Earring",
 		body="Kaykaus Bliaut",hands="Theo. Mitts +1",ring1="Janniston Ring",ring2="Lebeche Ring",
 		back="Twilight Cape",waist="Hachirin-no-Obi",legs="Ebers Pant. +2",feet="Kaykaus Boots"}
 		
 	sets.midcast.LightDayCuraga = {main="Daybreak",sub="Sors Shield",ammo="Pemphredo Tathlum",
-		head="Gende. Caubeen +1",neck="Incanter's Torque",ear1="Mendi. Earring",ear2="Glorious Earring",
+		head="Theo. Cap +1",neck="Incanter's Torque",ear1="Mendi. Earring",ear2="Glorious Earring",
 		body="Theo. Bliaut +1",hands="Theo. Mitts +1",ring1="Janniston Ring",ring2="Menelaus's Ring",
 		back="Twilight Cape",waist="Hachirin-no-Obi",legs="Ebers Pant. +2",feet="Kaykaus Boots"}
 
 	sets.midcast.Cure.DT = {main=gear.gada_enhancing_club,sub="Genmei Shield",ammo="Staunch Tathlum +1",
-		head="Gende. Caubeen +1",neck="Loricate Torque +1",ear1="Mendi. Earring",ear2="Glorious Earring",
+		head="Theo. Cap +1",neck="Loricate Torque +1",ear1="Mendi. Earring",ear2="Glorious Earring",
 		body="Ayanmo Corazza +2",hands="Gende. Gages +1",ring1="Defending Ring",ring2="Dark Ring",
 		back=gear.cape_midcast_cure,waist="Luminary Sash",legs="Ebers Pant. +2",feet="Gende. Galosh. +1"}
 		
 	--Melee Curesets are used whenever your Weapons state is set to anything but None.
 	sets.midcast.MeleeCure = {ammo="Pemphredo Tathlum",
-		head="Gende. Caubeen +1",neck="Incanter's Torque",ear1="Mendi. Earring",ear2="Glorious Earring",
+		head="Theo. Cap +1",neck="Incanter's Torque",ear1="Mendi. Earring",ear2="Glorious Earring",
 		body="Theo. Bliaut +1",hands="Kaykaus Cuffs",ring1="Janniston Ring",ring2="Lebeche Ring",
 		back=gear.cape_midcast_cure,waist="Luminary Sash",legs="Ebers Pant. +2",feet="Kaykaus Boots"}
 		
@@ -407,12 +407,12 @@ function init_gear_sets()
     			back="Archon Cape",}
 
 	sets.idle.PDT = {main="Bolelabunga",sub="Genmei Shield",ammo="Staunch Tathlum +1",
-		head="Gende. Caubeen +1",neck="Loricate Torque +1",ear1="Etiolation Earring",ear2="Alabaster Earring",
+		head="Theo. Cap +1",neck="Loricate Torque +1",ear1="Etiolation Earring",ear2="Alabaster Earring",
 		body="Vrikodara Jupon",hands="Gende. Gages +1",ring1="Defending Ring",ring2="Murky Ring",
 		back="Umbra Cape",waist="Flax Sash",legs="Assid. Pants +1",feet=gear.chironic_refresh_feet}
 		
 	sets.idle.MDT = {main="Daybreak",sub="Genmei Shield",ammo="Staunch Tathlum +1",
-		head="Gende. Caubeen +1",neck="Loricate Torque +1",ear1="Etiolation Earring",ear2="Alabaster Earring",
+		head="Theo. Cap +1",neck="Loricate Torque +1",ear1="Etiolation Earring",ear2="Alabaster Earring",
 		body="Vrikodara Jupon",hands="Gende. Gages +1",ring1="Defending Ring",ring2="Murky Ring",
 		back="Umbra Cape",waist="Flax Sash",legs="Assid. Pants +1",feet=gear.chironic_refresh_feet}
 		
@@ -424,12 +424,12 @@ function init_gear_sets()
     -- Defense sets
 
 	sets.defense.PDT = {main="Bolelabunga",sub="Genmei Shield",ammo="Staunch Tathlum +1",
-		head="Gende. Caubeen +1",neck="Loricate Torque +1",ear1="Etiolation Earring",ear2="Alabaster Earring",
+		head="Theo. Cap +1",neck="Loricate Torque +1",ear1="Etiolation Earring",ear2="Alabaster Earring",
 		body="Vrikodara Jupon",hands="Gende. Gages +1",ring1="Defending Ring",ring2="Murky Ring",
 		back="Umbra Cape",waist="Flax Sash",legs="Assid. Pants +1",feet=gear.chironic_refresh_feet}
 
 	sets.defense.MDT = {main="C. Palug Hammer",sub="Culminus",ammo="Staunch Tathlum +1",
-		head="Gende. Caubeen +1",neck="Loricate Torque +1",ear1="Etiolation Earring",ear2="Alabaster Earring",
+		head="Theo. Cap +1",neck="Loricate Torque +1",ear1="Etiolation Earring",ear2="Alabaster Earring",
 		body="Inyanga Jubbah +2",hands=gear.chironic_refresh_hands,ring1="Defending Ring",ring2="Murky Ring",
 		back="Umbra Cape",waist="Flax Sash",legs="Theo. Pant. +1",feet="Gende. Galosh. +1"}
 
