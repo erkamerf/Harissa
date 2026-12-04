@@ -321,7 +321,7 @@ function init_gear_sets()
 	sets.idle = {main="Bolelabunga",sub="Archduke's Shield",range=empty,ammo="Homiliary",
 		head="Viti. Chapeau +4",neck="Sanctity Necklace",ear1="Etiolation Earring",ear2="Alabaster Earring",
 		body="Jhakri Robe +2",hands="Volte Gloves",ring1="Stikini Ring +1",ring2="Chirich Ring +1",
-		back=gear.nuke_jse_back,waist="Null Belt",legs="Volte Brais",feet=gear.chironic_refresh_feet}
+		back="Moonlight Cape",waist="Null Belt",legs="Volte Brais",feet=gear.chironic_refresh_feet}
 		
 	sets.idle.PDT = {main="Terra's Staff",sub="Umbra Strap",range=empty,ammo="Staunch Tathlum +1",
 		head="Malignance Chapeau",neck="Loricate Torque +1",ear1="Etiolation Earring",ear2="Ethereal Earring",
