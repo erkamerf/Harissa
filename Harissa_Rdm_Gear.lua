@@ -115,17 +115,17 @@ function init_gear_sets()
 		
 	sets.precast.WS['Sanguine Blade'] = {range=empty,ammo="Pemphredo Tathlum",
 		head="Pixie Hairpin +1",neck="Baetyl Pendant",ear1="Regal Earring",ear2="Malignance Earring",
-		body="Lethargy Sayon +2",hands="Jhakri Cuffs +2",ring1="Metamor. Ring +1",ring2="Archon Ring",
+		body="Lethargy Sayon +3",hands="Jhakri Cuffs +2",ring1="Metamor. Ring +1",ring2="Archon Ring",
 		back=gear.nuke_jse_back,waist="Refoccilation Stone",legs="Leth. Fuseau +2",feet="Viti. Boots +4"}
 		
 	sets.precast.WS['Seraph Blade'] = {range=empty,ammo="Pemphredo Tathlum",
 		head="Leth. Chappel +2",neck="Baetyl Pendant",ear1="Regal Earring",ear2="Malignance Earring",
-		body="Lethargy Sayon +2",hands="Jhakri Cuffs +2",ring1="Shiva Ring +1",ring2="Freke Ring",
+		body="Lethargy Sayon +3",hands="Jhakri Cuffs +2",ring1="Shiva Ring +1",ring2="Freke Ring",
 		back=gear.nuke_jse_back,waist="Refoccilation Stone",legs="Leth. Fuseau +2",feet="Viti. Boots +4"}
 		
 	sets.precast.WS['Aeolian Edge'] = {range=empty,ammo="Pemphredo Tathlum",
 		head="Leth. Chappel +2",neck="Baetyl Pendant",ear1="Regal Earring",ear2="Malignance Earring",
-		body="Lethargy Sayon +2",hands="Jhakri Cuffs +2",ring1="Metamor. Ring +1",ring2="Freke Ring",
+		body="Lethargy Sayon +3",hands="Jhakri Cuffs +2",ring1="Metamor. Ring +1",ring2="Freke Ring",
 		back=gear.nuke_jse_back,waist="Refoccilation Stone",legs="Leth. Fuseau +2",feet="Viti. Boots +4"}
 
 	-- Midcast Sets
@@ -137,7 +137,7 @@ function init_gear_sets()
 	
 	-- Gear for Magic Burst mode.
     sets.MagicBurst = {main="Bunzi's Rod",sub="Culminus",ammo="Ghastly Tathlum +1",head="Bunzi's Hat",neck="Mizu. Kubikazari",ear1="Malignance Earring",ear2="Friomisi Earring",
-		body="Lethargy Sayon +2",hands="Amalric Gages +1",ring1="Mujin Band",ring2="Metamor. Ring +1",
+		body="Lethargy Sayon +3",hands="Amalric Gages +1",ring1="Mujin Band",ring2="Metamor. Ring +1",
 		back="Aurist's Cape +1",waist="Orpheus's Sash",legs="Leth. Fuseau +2",feet="Viti. Boots +4"}
 	
 	sets.midcast.FastRecast = {main=gear.grioavolr_fc_staff,sub="Clerisy Strap +1",range=empty,ammo="Hasty Pinion +1",
@@ -180,7 +180,7 @@ function init_gear_sets()
 
 	--Atrophy Gloves are better than Lethargy for me despite the set bonus for duration on others.		
 	sets.buff.ComposureOther = {head="Leth. Chappel +2",
-		body="Lethargy Sayon +2",hands="Atro. Gloves +4",
+		body="Lethargy Sayon +3",hands="Atro. Gloves +4",
 		legs="Leth. Fuseau +2",feet="Leth. Houseaux +2"}
 		
 	--Red Mage enhancing sets are handled in a different way from most, layered on due to the way Composure works
@@ -201,7 +201,7 @@ function init_gear_sets()
 	
 	sets.midcast['Enfeebling Magic'] = {main="Daybreak",sub="Culminus",range=empty,ammo="Regal Gem",
 		head="Viti. Chapeau +4",neck="Dls. Torque +2",ear1="Malignance Earring",ear2="Snotra Earring",
-		body="Lethargy Sayon +2",hands="Regal Cuffs",ring1="Kishar Ring",ring2="Stikini Ring +1",
+		body="Lethargy Sayon +3",hands="Regal Cuffs",ring1="Kishar Ring",ring2="Stikini Ring +1",
 		back=gear.nuke_jse_back,waist="Rumination Sash",legs="Chironic Hose",feet="Viti. Boots +4"}
 		
 	sets.midcast['Enfeebling Magic'].Resistant = {main="Daybreak",sub="Culminus",range=empty,ammo="Regal Gem",
@@ -241,17 +241,17 @@ function init_gear_sets()
 
     sets.midcast['Elemental Magic'] = {main="Bunzi's Rod",sub="Culminus",range=empty,ammo="Ghastly Tathlum +1",
         head="Leth. Chappel +2",neck="Mizu. Kubikazari",ear1="Malignance Earring",ear2="Friomisi Earring",
-        body="Lethargy Sayon +2",hands="Amalric Gages +1",ring1="Shiva Ring +1",ring2="Metamor. Ring",
+        body="Lethargy Sayon +3",hands="Amalric Gages +1",ring1="Shiva Ring +1",ring2="Metamor. Ring",
         back="Aurist's Cape +1",waist="Orpheus's Sash",legs="Leth. Fuseau +2",feet="Viti. Boots +4"}
 		
     sets.midcast['Elemental Magic'].Resistant = {main="Bunzi's Rod",sub="Culminus",ammo="Pemphredo Tathlum",
         head="Leth. Chappel +2",neck="Dls. Torque +2",ear1="Regal Earring",ear2="Friomisi Earring",
-        body="Lethargy Sayon +2",hands="Leth. Ganth. +2",ring1="Metamor. Ring +1",ring2="Freke Ring",
+        body="Lethargy Sayon +3",hands="Leth. Ganth. +2",ring1="Metamor. Ring +1",ring2="Freke Ring",
         back=gear.nuke_jse_back,waist="Yamabuki-no-Obi",legs="Leth. Fuseau +2",feet="Viti. Boots +4"}
 		
     sets.midcast['Elemental Magic'].Fodder = {main="Bunzi's Rod",sub="Culminus",range=empty,ammo="Ghastly Tathlum +1",
         head="Leth. Chappel +2",neck="Baetyl Pendant",ear1="Crematio Earring",ear2="Friomisi Earring",
-        body="Lethargy Sayon +2",hands="Amalric Gages +1",ring1="Shiva Ring +1",ring2="Freke Ring",
+        body="Lethargy Sayon +3",hands="Amalric Gages +1",ring1="Shiva Ring +1",ring2="Freke Ring",
         back=gear.nuke_jse_back,waist="Orpheus's Sash",legs="Leth. Fuseau +2",feet="Viti. Boots +4"}
 
     sets.midcast['Elemental Magic'].Proc = {main=empty,sub=empty,range=empty,ammo="Impatiens",
