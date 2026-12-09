@@ -98,7 +98,7 @@ function init_gear_sets()
 	-- Specific weaponskill sets.  Uses the base set if an appropriate WSMod version isn't found.
 	sets.precast.WS['Requiescat'] = {range=empty,ammo="Regal Gem",
 		head="Jhakri Coronal +2",neck="Fotia Gorget",ear1="Moonshade Earring",ear2="Sherida Earring",
-		body="Jhakri Robe +2",hands="Atrophy Gloves +4",ring1="Ifrit Ring +1",ring2="Rufescent Ring",
+		body="Lethargy Sayon +3",hands="Atrophy Gloves +4",ring1="Ifrit Ring +1",ring2="Rufescent Ring",
 		back=gear.wsd_jse_back,waist="Fotia Belt",legs="Nyame Flanchard",feet="Nyame Sollerets"}
 	
 	sets.precast.WS['Chant Du Cygne'] = {range=empty,ammo="Yetshila +1",
@@ -298,7 +298,7 @@ function init_gear_sets()
 	sets.buff.Saboteur = {hands="Leth. Gantherots +2"}
 	
 	sets.HPDown = {head="Pixie Hairpin +1",ear1="Mendicant's Earring",ear2="Evans Earring",
-		body="Jhakri Robe +2",hands="Jhakri Cuffs +2",ring1="Mephitas's Ring +1",ring2="Mephitas's Ring",
+		body="Lethargy Sayon +3",hands="Jhakri Cuffs +2",ring1="Mephitas's Ring +1",ring2="Mephitas's Ring",
 		back="Swith Cape +1",legs="Shedir Seraweels",feet="Jhakri Pigaches +2"}
 		
     sets.HPCure = {main="Daybreak",sub="Sors Shield",range=empty,ammo="Hasty Pinion +1",
@@ -313,14 +313,14 @@ function init_gear_sets()
 	-- Resting sets
 	sets.resting = {main="Chatoyant Staff",sub="Oneiros Grip",range=empty,ammo="Impatiens",
 		head="Viti. Chapeau +4",neck="Loricate Torque +1",ear1="Etiolation Earring",ear2="Ethereal Earring",
-		body="Jhakri Robe +2",hands="Volte Gloves",ring1="Defending Ring",ring2="Sheltered Ring",
+		body="Lethargy Sayon +3",hands="Volte Gloves",ring1="Defending Ring",ring2="Sheltered Ring",
 		back="Umbra Cape",waist="Flume Belt +1",legs="Lengo Pants",feet=gear.chironic_refresh_feet}
 	
 
 	-- Idle sets
 	sets.idle = {main="Bolelabunga",sub="Archduke's Shield",range=empty,ammo="Homiliary",
 		head="Viti. Chapeau +4",neck="Sanctity Necklace",ear1="Etiolation Earring",ear2="Alabaster Earring",
-		body="Jhakri Robe +2",hands="Volte Gloves",ring1="Stikini Ring +1",ring2="Chirich Ring +1",
+		body="Lethargy Sayon +3",hands="Volte Gloves",ring1="Stikini Ring +1",ring2="Chirich Ring +1",
 		back="Moonlight Cape",waist="Null Belt",legs="Volte Brais",feet=gear.chironic_refresh_feet}
 		
 	sets.idle.PDT = {main="Terra's Staff",sub="Umbra Strap",range=empty,ammo="Staunch Tathlum +1",
@@ -335,7 +335,7 @@ function init_gear_sets()
 		
 	sets.idle.Weak = {main="Bolelabunga",sub="Sacro Bulwark",range=empty,ammo="Homiliary",
 		head="Viti. Chapeau +4",neck="Loricate Torque +1",ear1="Etiolation Earring",ear2="Sanare Earring",
-		body="Jhakri Robe +2",hands="Volte Gloves",ring1="Defending Ring",ring2="Murky Ring",
+		body="Lethargy Sayon +3",hands="Volte Gloves",ring1="Defending Ring",ring2="Murky Ring",
 		back="Umbra Cape",waist="Flume Belt +1",legs="Volte Brais",feet=gear.chironic_refresh_feet}
 	
 	sets.idle.DTHippo = set_combine(sets.idle.PDT, {back="Umbra Cape",legs="Carmine Cuisses +1",feet="Hippo. Socks +1"})
