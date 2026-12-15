@@ -9,7 +9,8 @@ res = require 'resources'
 user_settings = {
     user_spells = {
         Healing = T{'Cure','Cure II'},
-        Geomancy = T{},
+        Geomancy = T{'Indi-Regen','Indi-Poison','Indi-Haste','Indi-STR','Indi-DEX','Indi-VIT',
+            'Indi-AGI','Indi-INT','Indi-MND','Indi-CHR',},
         Enhancing = T{'Protect','Shell','Barfire','Barwater','Barthunder','Barstone','Baraero','Barblizzard'},
 		--'Protect','Shell','Barfire','Barwater','Barthunder','Barstone','Baraero','Barblizzard'--
         Ninjutsu = T{},
@@ -533,13 +534,17 @@ function get_rate(tab)
     return running_total
 end
 windower.raw_register_event('incoming chunk', function(id, data, modified, injected, blocked)
+    --windower.send_command('input /echo raw event occured!')
     if id == 0x062 then
         local packet = packets.parse('incoming', data)
         gs_skillup.skill = packet
         updatedisplay()
     end
     if id == 0x0DF and skilluprun then
-        if data:unpack('I', 0x0D) == player.max_mp and skilluprun then
+        --windower.send_command('input /echo '..tostring(id))
+        if data:unpack('I', 0x0D) >= player.max_mp - (player.max_mp * 0.05) and skilluprun then
+            --windower.send_command('input /echo '..tostring(data.unpack('I', 0x0D)))
+            windower.send_command('input /echo '..tostring(player.max_mp))
             windower.send_command('input /heal off')
         end
     end
