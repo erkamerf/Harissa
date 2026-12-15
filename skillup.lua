@@ -10,7 +10,7 @@ user_settings = {
     user_spells = {
         Healing = T{'Cure','Cure II'},
         Geomancy = T{'Indi-Regen','Indi-Poison','Indi-Haste','Indi-STR','Indi-DEX','Indi-VIT',
-            'Indi-AGI','Indi-INT','Indi-MND','Indi-CHR',},
+            'Indi-AGI','Indi-INT','Indi-MND','Indi-CHR','Indi-Refresh',},
         Enhancing = T{'Protect','Shell','Barfire','Barwater','Barthunder','Barstone','Baraero','Barblizzard'},
 		--'Protect','Shell','Barfire','Barwater','Barthunder','Barstone','Baraero','Barblizzard'--
         Ninjutsu = T{},
